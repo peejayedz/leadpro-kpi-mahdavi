@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:29:51.485Z",
+  "generatedAt": "2026-11-29T20:50:58.980Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1795932000000,
-      "to": 1795955391485,
+      "to": 1795985458980,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -344,7 +344,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1795413600000,
-      "to": 1795955391485,
+      "to": 1795985458980,
       "current": {
         "totalLeads": 46,
         "contacted": 0,
@@ -456,7 +456,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -495,6 +495,11 @@
             0
           ],
           [
+            "Facebook Ads PI Quiz",
+            2,
+            0
+          ],
+          [
             "Google Ads Assets - PMAX Houston",
             2,
             0
@@ -508,17 +513,12 @@
             "Chat",
             1,
             0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ],
           [
@@ -527,13 +527,13 @@
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -838,10 +838,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795350591485,
-      "to": 1795955391485,
+      "from": 1795380658980,
+      "to": 1795985458980,
       "current": {
-        "totalLeads": 47,
+        "totalLeads": 46,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -893,27 +893,22 @@
             "Google Ads Assets - PMAX Houston",
             2,
             0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            47,
+            46,
             0
           ]
         ],
-        "attributedLeads": 47,
+        "attributedLeads": 46,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            47,
+            46,
             "newLeads",
             null
           ],
@@ -956,7 +951,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -995,6 +990,11 @@
             0
           ],
           [
+            "Facebook Ads PI Quiz",
+            2,
+            0
+          ],
+          [
             "Google Ads Assets - PMAX Houston",
             2,
             0
@@ -1008,17 +1008,12 @@
             "Chat",
             1,
             0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ],
           [
@@ -1027,13 +1022,13 @@
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -1078,8 +1073,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793363391485,
-      "to": 1795955391485,
+      "from": 1793393458980,
+      "to": 1795985458980,
       "current": {
         "totalLeads": 181,
         "contacted": 0,
@@ -1318,8 +1313,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788179391485,
-      "to": 1795955391485,
+      "from": 1788209458980,
+      "to": 1795985458980,
       "current": {
         "totalLeads": 186,
         "contacted": 1,
@@ -1466,7 +1461,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 11,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1496,14 +1491,14 @@
         "bySource": [
           [
             "Chat",
-            11,
+            10,
             0
           ]
         ],
         "byChannel": [
           [
             "Google Organic Search",
-            6,
+            5,
             0
           ],
           [
@@ -1517,13 +1512,13 @@
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 10,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            10,
             "newLeads",
             null
           ],
@@ -1569,7 +1564,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1793509200000,
-      "to": 1795955391485,
+      "to": 1795985458980,
       "current": {
         "totalLeads": 181,
         "contacted": 0,
@@ -1999,7 +1994,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1795955391485,
+      "to": 1795985458980,
       "current": {
         "totalLeads": 182,
         "contacted": 0,
