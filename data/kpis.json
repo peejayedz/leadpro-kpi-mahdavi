@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:50:58.980Z",
+  "generatedAt": "2026-11-30T02:39:20.070Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1795932000000,
-      "to": 1795985458980,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -344,7 +344,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1795413600000,
-      "to": 1795985458980,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 46,
         "contacted": 0,
@@ -838,8 +838,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795380658980,
-      "to": 1795985458980,
+      "from": 1795401560070,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 46,
         "contacted": 0,
@@ -1073,8 +1073,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793393458980,
-      "to": 1795985458980,
+      "from": 1793414360070,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 181,
         "contacted": 0,
@@ -1313,8 +1313,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788209458980,
-      "to": 1795985458980,
+      "from": 1788230360070,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 186,
         "contacted": 1,
@@ -1564,7 +1564,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1793509200000,
-      "to": 1795985458980,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 181,
         "contacted": 0,
@@ -1994,7 +1994,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1795985458980,
+      "to": 1796006360070,
       "current": {
         "totalLeads": 182,
         "contacted": 0,
