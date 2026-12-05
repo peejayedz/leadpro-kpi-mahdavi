@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:33:29.460Z",
+  "generatedAt": "2026-12-05T18:56:07.852Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796450400000,
-      "to": 1796466809460,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -102,13 +102,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 6,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "qualified": 0,
@@ -126,18 +126,35 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google Business Profile - Houston",
+            4,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            2,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            6,
+            0
+          ]
+        ],
+        "attributedLeads": 6,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            6,
             "newLeads",
             null
           ],
@@ -388,7 +405,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796018400000,
-      "to": 1796466809460,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 53,
         "contacted": 0,
@@ -852,8 +869,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795862009460,
-      "to": 1796466809460,
+      "from": 1795892167852,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 53,
         "contacted": 0,
@@ -970,7 +987,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 48,
+        "totalLeads": 47,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1027,11 +1044,6 @@
             "Facebook Ads PI Quiz",
             1,
             0
-          ],
-          [
-            "Chat",
-            1,
-            0
           ]
         ],
         "byChannel": [
@@ -1039,20 +1051,15 @@
             "Third Party",
             47,
             0
-          ],
-          [
-            "Google Organic Search",
-            1,
-            0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 47,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            47,
             "newLeads",
             null
           ],
@@ -1097,8 +1104,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793874809460,
-      "to": 1796466809460,
+      "from": 1793904967852,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 234,
         "contacted": 0,
@@ -1337,8 +1344,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788690809460,
-      "to": 1796466809460,
+      "from": 1788720967852,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 238,
         "contacted": 1,
@@ -1588,7 +1595,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796466809460,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 42,
         "contacted": 0,
@@ -2026,7 +2033,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796466809460,
+      "to": 1796496967852,
       "current": {
         "totalLeads": 235,
         "contacted": 0,
