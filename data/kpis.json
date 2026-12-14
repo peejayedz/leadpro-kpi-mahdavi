@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:36:58.696Z",
+  "generatedAt": "2026-12-14T23:25:18.816Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -21,8 +21,191 @@
   "periods": {
     "today": {
       "label": "Today",
+      "from": 1797228000000,
+      "to": 1797290718816,
+      "current": {
+        "totalLeads": 10,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Google Business Profile - Houston",
+            6,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            3,
+            0
+          ],
+          [
+            "Google Ads Assets - PMAX Houston",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            10,
+            0
+          ]
+        ],
+        "attributedLeads": 10,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            10,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
+        "totalLeads": 0,
+        "contacted": 0,
+        "contactRatePct": null,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": null,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": null,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
+        "stageMoved": 0,
+        "attributionPct": null,
+        "funnel": [
+          [
+            "New leads",
+            0,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      }
+    },
+    "yesterday": {
+      "label": "Yesterday",
       "from": 1797141600000,
-      "to": 1797226618696,
+      "to": 1797228000000,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -192,212 +375,12 @@
         ]
       }
     },
-    "yesterday": {
-      "label": "Yesterday",
-      "from": 1797055200000,
-      "to": 1797141600000,
-      "current": {
-        "totalLeads": 1,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Houston",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            1,
-            0
-          ]
-        ],
-        "attributedLeads": 1,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            1,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
-        "totalLeads": 7,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Houston",
-            4,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            1,
-            0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            1,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            7,
-            0
-          ]
-        ],
-        "attributedLeads": 7,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            7,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      }
-    },
     "thisWeek": {
       "label": "This week",
-      "from": 1796623200000,
-      "to": 1797226618696,
+      "from": 1797228000000,
+      "to": 1797290718816,
       "current": {
-        "totalLeads": 43,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -427,49 +410,34 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            24,
+            6,
             0
           ],
           [
             "Website Number Pool - Houston",
-            9,
-            0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            4,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            2,
-            0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
-            2,
+            3,
             0
           ],
           [
             "Google Ads Assets - PMAX Houston",
-            2,
+            1,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            43,
+            10,
             0
           ]
         ],
-        "attributedLeads": 43,
+        "attributedLeads": 10,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            43,
+            10,
             "newLeads",
             null
           ],
@@ -512,7 +480,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 54,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -542,31 +510,11 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            34,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            11,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            4,
-            0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            2,
+            5,
             0
           ],
           [
             "Google Ads Assets - PMAX Houston",
-            2,
-            0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
             1,
             0
           ]
@@ -574,17 +522,17 @@
         "byChannel": [
           [
             "Third Party",
-            54,
+            6,
             0
           ]
         ],
-        "attributedLeads": 54,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            54,
+            6,
             "newLeads",
             null
           ],
@@ -629,238 +577,8 @@
     },
     "lastWeek": {
       "label": "Last week",
-      "from": 1796018400000,
-      "to": 1796623200000,
-      "current": {
-        "totalLeads": 54,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Houston",
-            34,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            11,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            4,
-            0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            2,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Houston",
-            2,
-            0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            54,
-            0
-          ]
-        ],
-        "attributedLeads": 54,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            54,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
-        "totalLeads": 46,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Houston",
-            28,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            11,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            3,
-            0
-          ],
-          [
-            "Newsletter",
-            2,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Houston",
-            2,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            46,
-            0
-          ]
-        ],
-        "attributedLeads": 46,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            46,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      }
-    },
-    "last7": {
-      "label": "Last 7 days",
-      "from": 1796621818696,
-      "to": 1797226618696,
+      "from": 1796623200000,
+      "to": 1797228000000,
       "current": {
         "totalLeads": 43,
         "contacted": 0,
@@ -892,7 +610,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            24,
+            25,
             0
           ],
           [
@@ -906,11 +624,6 @@
             0
           ],
           [
-            "Google Ads Assets",
-            2,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP",
             2,
             0
@@ -918,6 +631,11 @@
           [
             "Google Ads Assets - PMAX Houston",
             2,
+            0
+          ],
+          [
+            "Google Ads Assets",
+            1,
             0
           ]
         ],
@@ -1092,12 +810,12 @@
         ]
       }
     },
-    "last30": {
-      "label": "Last 30 days",
-      "from": 1794634618696,
-      "to": 1797226618696,
+    "last7": {
+      "label": "Last 7 days",
+      "from": 1796685918816,
+      "to": 1797290718816,
       "current": {
-        "totalLeads": 213,
+        "totalLeads": 47,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1127,41 +845,31 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            130,
+            26,
             0
           ],
           [
             "Website Number Pool - Houston",
-            50,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            11,
+            12,
             0
           ],
           [
             "Facebook Ads PI Quiz",
-            8,
+            4,
             0
           ],
           [
             "Google Ads Assets - PMAX Houston",
-            8,
-            0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
-            3,
-            0
-          ],
-          [
-            "Newsletter",
             2,
             0
           ],
           [
-            "Chat",
+            "Google Ads location extensions phone for GBP",
+            2,
+            0
+          ],
+          [
+            "Google Ads Assets",
             1,
             0
           ]
@@ -1169,22 +877,17 @@
         "byChannel": [
           [
             "Third Party",
-            212,
-            0
-          ],
-          [
-            "Google Organic Search",
-            1,
+            47,
             0
           ]
         ],
-        "attributedLeads": 213,
+        "attributedLeads": 47,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            213,
+            47,
             "newLeads",
             null
           ],
@@ -1227,7 +930,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 66,
+        "totalLeads": 49,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1257,12 +960,262 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            40,
+            31,
             0
           ],
           [
             "Website Number Pool - Houston",
-            11,
+            10,
+            0
+          ],
+          [
+            "Google Ads Assets",
+            3,
+            0
+          ],
+          [
+            "Google Ads Assets - PMAX Houston",
+            2,
+            0
+          ],
+          [
+            "Facebook Ads PI Quiz",
+            2,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            49,
+            0
+          ]
+        ],
+        "attributedLeads": 49,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            49,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      }
+    },
+    "last30": {
+      "label": "Last 30 days",
+      "from": 1794698718816,
+      "to": 1797290718816,
+      "current": {
+        "totalLeads": 220,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Google Business Profile - Houston",
+            135,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            52,
+            0
+          ],
+          [
+            "Google Ads Assets",
+            10,
+            0
+          ],
+          [
+            "Google Ads Assets - PMAX Houston",
+            9,
+            0
+          ],
+          [
+            "Facebook Ads PI Quiz",
+            8,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            3,
+            0
+          ],
+          [
+            "Newsletter",
+            2,
+            0
+          ],
+          [
+            "Chat",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            219,
+            0
+          ],
+          [
+            "Google Organic Search",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 220,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            220,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
+        "totalLeads": 69,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Google Business Profile - Houston",
+            42,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            12,
             0
           ],
           [
@@ -1289,7 +1242,7 @@
         "byChannel": [
           [
             "Third Party",
-            56,
+            59,
             0
           ],
           [
@@ -1313,13 +1266,13 @@
             0
           ]
         ],
-        "attributedLeads": 66,
+        "attributedLeads": 69,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            66,
+            69,
             "newLeads",
             null
           ],
@@ -1364,10 +1317,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789450618696,
-      "to": 1797226618696,
+      "from": 1789514718816,
+      "to": 1797290718816,
       "current": {
-        "totalLeads": 280,
+        "totalLeads": 290,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1397,17 +1350,17 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            170,
+            177,
             0
           ],
           [
             "Website Number Pool - Houston",
-            61,
+            64,
             0
           ],
           [
             "Google Ads Assets",
-            15,
+            14,
             0
           ],
           [
@@ -1416,13 +1369,13 @@
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Google Ads Assets - PMAX Houston",
             9,
             0
           ],
           [
-            "Google Ads Assets - PMAX Houston",
-            8,
+            "Facebook Ads PI Quiz",
+            9,
             0
           ],
           [
@@ -1439,7 +1392,7 @@
         "byChannel": [
           [
             "Third Party",
-            268,
+            278,
             0
           ],
           [
@@ -1463,13 +1416,13 @@
             0
           ]
         ],
-        "attributedLeads": 280,
+        "attributedLeads": 290,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            280,
+            290,
             "newLeads",
             null
           ],
@@ -1620,9 +1573,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797226618696,
+      "to": 1797290718816,
       "current": {
-        "totalLeads": 86,
+        "totalLeads": 96,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1652,12 +1605,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            50,
+            57,
             0
           ],
           [
             "Website Number Pool - Houston",
-            19,
+            22,
             0
           ],
           [
@@ -1666,17 +1619,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Houston",
+            4,
+            0
+          ],
+          [
             "Google Ads Assets",
-            5,
+            4,
             0
           ],
           [
             "Google Ads location extensions phone for GBP",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Houston",
             3,
             0
           ]
@@ -1684,17 +1637,17 @@
         "byChannel": [
           [
             "Third Party",
-            86,
+            96,
             0
           ]
         ],
-        "attributedLeads": 86,
+        "attributedLeads": 96,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            86,
+            96,
             "newLeads",
             null
           ],
@@ -1737,7 +1690,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 65,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1767,12 +1720,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            40,
+            42,
             0
           ],
           [
             "Website Number Pool - Houston",
-            11,
+            12,
             0
           ],
           [
@@ -1799,7 +1752,7 @@
         "byChannel": [
           [
             "Third Party",
-            56,
+            59,
             0
           ],
           [
@@ -1823,13 +1776,13 @@
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            68,
             "newLeads",
             null
           ],
@@ -2115,9 +2068,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797226618696,
+      "to": 1797290718816,
       "current": {
-        "totalLeads": 279,
+        "totalLeads": 289,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2147,17 +2100,17 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            170,
+            177,
             0
           ],
           [
             "Website Number Pool - Houston",
-            61,
+            64,
             0
           ],
           [
             "Google Ads Assets",
-            15,
+            14,
             0
           ],
           [
@@ -2166,13 +2119,13 @@
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Google Ads Assets - PMAX Houston",
             9,
             0
           ],
           [
-            "Google Ads Assets - PMAX Houston",
-            8,
+            "Facebook Ads PI Quiz",
+            9,
             0
           ],
           [
@@ -2189,7 +2142,7 @@
         "byChannel": [
           [
             "Third Party",
-            268,
+            278,
             0
           ],
           [
@@ -2213,13 +2166,13 @@
             0
           ]
         ],
-        "attributedLeads": 279,
+        "attributedLeads": 289,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            279,
+            289,
             "newLeads",
             null
           ],
