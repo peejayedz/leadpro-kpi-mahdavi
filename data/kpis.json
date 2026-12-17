@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:52:33.252Z",
+  "generatedAt": "2026-12-17T00:53:02.722Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797400800000,
-      "to": 1797447153252,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 8,
+        "totalLeads": 16,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,7 +54,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            3,
+            7,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            4,
             0
           ],
           [
@@ -63,7 +68,7 @@
             0
           ],
           [
-            "Website Number Pool - Houston",
+            "Facebook / META ads",
             1,
             0
           ],
@@ -76,17 +81,17 @@
         "byChannel": [
           [
             "Third Party",
-            8,
+            16,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 16,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            16,
             "newLeads",
             null
           ],
@@ -129,7 +134,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -159,7 +164,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            2,
+            3,
             0
           ],
           [
@@ -171,17 +176,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -263,7 +268,7 @@
             0
           ],
           [
-            "Facebook / META ads",
+            "Facebook Ads PI Quiz",
             1,
             0
           ],
@@ -432,9 +437,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797228000000,
-      "to": 1797447153252,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 32,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -464,12 +469,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            12,
+            16,
             0
           ],
           [
             "Website Number Pool - Houston",
-            6,
+            9,
             0
           ],
           [
@@ -478,12 +483,17 @@
             0
           ],
           [
+            "Facebook / META ads",
+            1,
+            0
+          ],
+          [
             "mahdavilawfirm.com / referral",
             1,
             0
           ],
           [
-            "Facebook / META ads",
+            "Facebook Ads PI Quiz",
             1,
             0
           ],
@@ -496,17 +506,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            32,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 32,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            32,
             "newLeads",
             null
           ],
@@ -549,7 +559,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 18,
+        "totalLeads": 24,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -579,17 +589,17 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            11,
+            16,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            3,
             0
           ],
           [
             "Facebook Ads PI Quiz",
             3,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            2,
             0
           ],
           [
@@ -606,17 +616,17 @@
         "byChannel": [
           [
             "Third Party",
-            18,
+            24,
             0
           ]
         ],
-        "attributedLeads": 18,
+        "attributedLeads": 24,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            18,
+            24,
             "newLeads",
             null
           ],
@@ -896,10 +906,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796842353252,
-      "to": 1797447153252,
+      "from": 1796863982722,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 49,
+        "totalLeads": 51,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -929,12 +939,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            26,
+            25,
             0
           ],
           [
             "Website Number Pool - Houston",
-            13,
+            15,
             0
           ],
           [
@@ -943,13 +953,13 @@
             0
           ],
           [
-            "Google Ads Assets - PMAX Houston",
+            "Facebook Ads PI Quiz",
             2,
             0
           ],
           [
-            "mahdavilawfirm.com / referral",
-            1,
+            "Google Ads Assets - PMAX Houston",
+            2,
             0
           ],
           [
@@ -958,12 +968,12 @@
             0
           ],
           [
-            "Google Ads Assets",
+            "mahdavilawfirm.com / referral",
             1,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Google Ads Assets",
             1,
             0
           ],
@@ -976,17 +986,17 @@
         "byChannel": [
           [
             "Third Party",
-            49,
+            51,
             0
           ]
         ],
-        "attributedLeads": 49,
+        "attributedLeads": 51,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            49,
+            51,
             "newLeads",
             null
           ],
@@ -1059,12 +1069,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            26,
+            28,
             0
           ],
           [
             "Website Number Pool - Houston",
-            9,
+            7,
             0
           ],
           [
@@ -1146,10 +1156,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794855153252,
-      "to": 1797447153252,
+      "from": 1794876782722,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 226,
+        "totalLeads": 225,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1179,7 +1189,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            134,
+            132,
             0
           ],
           [
@@ -1193,13 +1203,13 @@
             0
           ],
           [
-            "Google Ads Assets - PMAX Houston",
+            "Facebook Ads PI Quiz",
             9,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            8,
+            "Google Ads Assets - PMAX Houston",
+            9,
             0
           ],
           [
@@ -1218,12 +1228,12 @@
             0
           ],
           [
-            "mahdavilawfirm.com / referral",
+            "Facebook / META ads",
             1,
             0
           ],
           [
-            "Facebook / META ads",
+            "mahdavilawfirm.com / referral",
             1,
             0
           ],
@@ -1236,7 +1246,7 @@
         "byChannel": [
           [
             "Third Party",
-            225,
+            224,
             0
           ],
           [
@@ -1245,13 +1255,13 @@
             0
           ]
         ],
-        "attributedLeads": 226,
+        "attributedLeads": 225,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            226,
+            225,
             "newLeads",
             null
           ],
@@ -1294,7 +1304,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 76,
+        "totalLeads": 85,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1324,12 +1334,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            48,
+            54,
             0
           ],
           [
             "Website Number Pool - Houston",
-            14,
+            17,
             0
           ],
           [
@@ -1356,7 +1366,7 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            76,
             0
           ],
           [
@@ -1380,13 +1390,13 @@
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 85,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            85,
             "newLeads",
             null
           ],
@@ -1431,10 +1441,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789671153252,
-      "to": 1797447153252,
+      "from": 1789692782722,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 304,
+        "totalLeads": 312,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1464,12 +1474,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            182,
+            186,
             0
           ],
           [
             "Website Number Pool - Houston",
-            68,
+            71,
             0
           ],
           [
@@ -1483,12 +1493,12 @@
             0
           ],
           [
-            "Google Ads Assets - PMAX Houston",
-            9,
+            "Facebook Ads PI Quiz",
+            10,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Google Ads Assets - PMAX Houston",
             9,
             0
           ],
@@ -1508,12 +1518,12 @@
             0
           ],
           [
-            "mahdavilawfirm.com / referral",
+            "Facebook / META ads",
             1,
             0
           ],
           [
-            "Facebook / META ads",
+            "mahdavilawfirm.com / referral",
             1,
             0
           ]
@@ -1521,7 +1531,7 @@
         "byChannel": [
           [
             "Third Party",
-            292,
+            300,
             0
           ],
           [
@@ -1545,13 +1555,13 @@
             0
           ]
         ],
-        "attributedLeads": 304,
+        "attributedLeads": 312,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            304,
+            312,
             "newLeads",
             null
           ],
@@ -1702,9 +1712,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797447153252,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 110,
+        "totalLeads": 118,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1734,17 +1744,17 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            62,
+            66,
             0
           ],
           [
             "Website Number Pool - Houston",
-            26,
+            29,
             0
           ],
           [
             "Facebook Ads PI Quiz",
-            6,
+            7,
             0
           ],
           [
@@ -1768,12 +1778,12 @@
             0
           ],
           [
-            "mahdavilawfirm.com / referral",
+            "Facebook / META ads",
             1,
             0
           ],
           [
-            "Facebook / META ads",
+            "mahdavilawfirm.com / referral",
             1,
             0
           ]
@@ -1781,17 +1791,17 @@
         "byChannel": [
           [
             "Third Party",
-            110,
+            118,
             0
           ]
         ],
-        "attributedLeads": 110,
+        "attributedLeads": 118,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            110,
+            118,
             "newLeads",
             null
           ],
@@ -1834,7 +1844,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 76,
+        "totalLeads": 85,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1864,12 +1874,12 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            48,
+            54,
             0
           ],
           [
             "Website Number Pool - Houston",
-            14,
+            17,
             0
           ],
           [
@@ -1896,7 +1906,7 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            76,
             0
           ],
           [
@@ -1920,13 +1930,13 @@
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 85,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            85,
             "newLeads",
             null
           ],
@@ -2212,9 +2222,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797447153252,
+      "to": 1797468782722,
       "current": {
-        "totalLeads": 303,
+        "totalLeads": 311,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2244,17 +2254,22 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            182,
+            186,
             0
           ],
           [
             "Website Number Pool - Houston",
-            68,
+            71,
             0
           ],
           [
             "Google Ads Assets",
             14,
+            0
+          ],
+          [
+            "Facebook Ads PI Quiz",
+            10,
             0
           ],
           [
@@ -2264,11 +2279,6 @@
           ],
           [
             "Google Ads Assets - PMAX Houston",
-            9,
-            0
-          ],
-          [
-            "Facebook Ads PI Quiz",
             9,
             0
           ],
@@ -2288,12 +2298,12 @@
             0
           ],
           [
-            "mahdavilawfirm.com / referral",
+            "Facebook / META ads",
             1,
             0
           ],
           [
-            "Facebook / META ads",
+            "mahdavilawfirm.com / referral",
             1,
             0
           ]
@@ -2301,7 +2311,7 @@
         "byChannel": [
           [
             "Third Party",
-            292,
+            300,
             0
           ],
           [
@@ -2325,13 +2335,13 @@
             0
           ]
         ],
-        "attributedLeads": 303,
+        "attributedLeads": 311,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            303,
+            311,
             "newLeads",
             null
           ],
