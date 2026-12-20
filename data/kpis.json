@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:46:58.758Z",
+  "generatedAt": "2026-12-20T22:16:44.696Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797746400000,
-      "to": 1797792418758,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -56,22 +56,27 @@
             "Facebook / META ads",
             2,
             0
+          ],
+          [
+            "Facebook Ads PI Quiz",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -114,7 +119,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -146,22 +151,27 @@
             "Facebook / META ads",
             3,
             0
+          ],
+          [
+            "Google Business Profile - Houston",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -422,9 +432,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797228000000,
-      "to": 1797792418758,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -468,13 +478,13 @@
             0
           ],
           [
-            "(direct)",
+            "Facebook Ads PI Quiz",
             3,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            2,
+            "(direct)",
+            3,
             0
           ],
           [
@@ -516,17 +526,17 @@
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -921,10 +931,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797187618758,
-      "to": 1797792418758,
+      "from": 1797200204696,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -968,13 +978,13 @@
             0
           ],
           [
-            "(direct)",
+            "Facebook Ads PI Quiz",
             3,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            2,
+            "(direct)",
+            3,
             0
           ],
           [
@@ -1016,17 +1026,17 @@
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -1186,10 +1196,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795200418758,
-      "to": 1797792418758,
+      "from": 1795213004696,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 209,
+        "totalLeads": 207,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1219,7 +1229,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            111,
+            108,
             0
           ],
           [
@@ -1228,13 +1238,13 @@
             0
           ],
           [
-            "Facebook / META ads",
+            "Facebook Ads PI Quiz",
             11,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            10,
+            "Facebook / META ads",
+            11,
             0
           ],
           [
@@ -1286,7 +1296,7 @@
         "byChannel": [
           [
             "Third Party",
-            208,
+            206,
             0
           ],
           [
@@ -1295,13 +1305,13 @@
             0
           ]
         ],
-        "attributedLeads": 209,
+        "attributedLeads": 207,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            209,
+            207,
             "newLeads",
             null
           ],
@@ -1344,7 +1354,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 129,
+        "totalLeads": 132,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1374,7 +1384,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            80,
+            83,
             0
           ],
           [
@@ -1411,7 +1421,7 @@
         "byChannel": [
           [
             "Third Party",
-            120,
+            123,
             0
           ],
           [
@@ -1435,13 +1445,13 @@
             0
           ]
         ],
-        "attributedLeads": 129,
+        "attributedLeads": 132,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            129,
+            132,
             "newLeads",
             null
           ],
@@ -1486,10 +1496,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790016418758,
-      "to": 1797792418758,
+      "from": 1790029004696,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 340,
+        "totalLeads": 341,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1533,12 +1543,12 @@
             0
           ],
           [
-            "Facebook / META ads",
-            11,
+            "Facebook Ads PI Quiz",
+            12,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Facebook / META ads",
             11,
             0
           ],
@@ -1586,7 +1596,7 @@
         "byChannel": [
           [
             "Third Party",
-            328,
+            329,
             0
           ],
           [
@@ -1610,13 +1620,13 @@
             0
           ]
         ],
-        "attributedLeads": 340,
+        "attributedLeads": 341,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            340,
+            341,
             "newLeads",
             null
           ],
@@ -1767,9 +1777,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797792418758,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 146,
+        "totalLeads": 147,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1814,7 +1824,7 @@
           ],
           [
             "Facebook Ads PI Quiz",
-            8,
+            9,
             0
           ],
           [
@@ -1861,17 +1871,17 @@
         "byChannel": [
           [
             "Third Party",
-            146,
+            147,
             0
           ]
         ],
-        "attributedLeads": 146,
+        "attributedLeads": 147,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            146,
+            147,
             "newLeads",
             null
           ],
@@ -1914,7 +1924,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 129,
+        "totalLeads": 132,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1944,7 +1954,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            80,
+            83,
             0
           ],
           [
@@ -1981,7 +1991,7 @@
         "byChannel": [
           [
             "Third Party",
-            120,
+            123,
             0
           ],
           [
@@ -2005,13 +2015,13 @@
             0
           ]
         ],
-        "attributedLeads": 129,
+        "attributedLeads": 132,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            129,
+            132,
             "newLeads",
             null
           ],
@@ -2297,9 +2307,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797792418758,
+      "to": 1797805004696,
       "current": {
-        "totalLeads": 339,
+        "totalLeads": 340,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2343,12 +2353,12 @@
             0
           ],
           [
-            "Facebook / META ads",
-            11,
+            "Facebook Ads PI Quiz",
+            12,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Facebook / META ads",
             11,
             0
           ],
@@ -2396,7 +2406,7 @@
         "byChannel": [
           [
             "Third Party",
-            328,
+            329,
             0
           ],
           [
@@ -2420,13 +2430,13 @@
             0
           ]
         ],
-        "attributedLeads": 339,
+        "attributedLeads": 340,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            339,
+            340,
             "newLeads",
             null
           ],
